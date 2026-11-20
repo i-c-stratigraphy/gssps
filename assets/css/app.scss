@@ -98,7 +98,7 @@ a:focus-visible { outline: 3px solid $ics-quaternary; outline-offset: 3px; }
 // Retain GSSP table and expandable-description behaviour within the new theme.
 .complete, .complete2 { display: none; }
 .more, .more2 { cursor: pointer; color: $primary; font-style: italic; }
-.content table.ages { width: 100%; border-collapse: collapse; }
+.content table.ages { width: 100%; border-collapse: collapse; border: 1px solid #888; }
 .content table.ages td, .content table.ages th { border: 1px solid #888; padding: .5em; }
 .content table.ages tr.headerRow { background-color: #eee; }
 .bib { text-indent: -2em; padding-left: 2em; }
