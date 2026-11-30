@@ -32,10 +32,8 @@ CONTAINMENT = (TIME.intervalStartedBy, TIME.intervalContains, TIME.intervalFinis
 GTSD = Namespace("https://data.stratigraphy.org/data/gts/")
 DATASET_IRI = URIRef("https://data.stratigraphy.org/data/gssps")
 COLUMNS = ("name", "mya", "loc", "wkt", "bl", "ce", "s", "colour", "cit")
-# Percentage proportions of the reference Quaternary table, shared by every table.
+# Relative proportions after the fixed-width Stage and Age columns.
 COLUMN_WIDTHS = {
-    "name": 8.25,
-    "mya": 4.62,
     "loc": 11.82,
     "wkt": 7.51,
     "bl": 17.49,
@@ -333,6 +331,30 @@ def subject_page(
     return None
 
 
+def stage_link_style(background: str) -> str:
+    """Use white when a dark or low-contrast background obscures orange links."""
+    if not re.fullmatch(r"#[0-9a-fA-F]{6}", background):
+        return ""
+
+    def luminance(colour: str) -> float:
+        channels = [int(colour[index : index + 2], 16) / 255 for index in (1, 3, 5)]
+        linear = [
+            value / 12.92 if value <= 0.04045 else ((value + 0.055) / 1.055) ** 2.4
+            for value in channels
+        ]
+        return sum(
+            value * weight for value, weight in zip(linear, (0.2126, 0.7152, 0.0722))
+        )
+
+    backdrop = luminance(background)
+    orange = luminance("#D45113")
+    orange_contrast = (max(backdrop, orange) + 0.05) / (min(backdrop, orange) + 0.05)
+    white_contrast = 1.05 / (backdrop + 0.05)
+    if backdrop < 0.18 or (orange_contrast < 3 and white_contrast > orange_contrast):
+        return "color:#fff"
+    return ""
+
+
 def write_table(
     g: Graph,
     rows: dict,
@@ -369,7 +391,18 @@ def write_table(
             ):
                 with colgroup():
                     for column in columns:
-                        col(style=f"width:{COLUMN_WIDTHS[column]:.2f}%")
+                        if column == "name":
+                            width = "calc(16ch + 1em)"
+                        elif column == "mya":
+                            # Fits "241.464 ± 0.28" plus horizontal cell padding.
+                            width = "calc(12ch + 1em)"
+                        else:
+                            share = COLUMN_WIDTHS[column] / sum(COLUMN_WIDTHS.values())
+                            width = (
+                                f"calc({share * 100:.6f}% - "
+                                f"{share * 28:.6f}ch - {share * 2:.6f}em)"
+                            )
+                        col(style=f"width:{width}")
                 with thead(), tr():
                     for column in columns:
                         th(column)
@@ -427,22 +460,31 @@ def write_table(
                                                 )
                                             else:
                                                 text(str(item))
-                                elif (
-                                    column == "mya"
-                                    and row.get("uncertainty") is not None
-                                ):
-                                    td(f"{value} ± {row['uncertainty']}")
+                                elif column == "mya":
+                                    age = (
+                                        f"{value} ± {row['uncertainty']}"
+                                        if row.get("uncertainty") is not None
+                                        else value
+                                    )
+                                    td(age, style="white-space:nowrap")
                                 elif column == "name":
                                     with td(
-                                        style=f"background-color:{row['colour']}"
-                                        if row["colour"]
-                                        else ""
+                                        style="white-space:nowrap;"
+                                        + (
+                                            f"background-color:{row['colour']}"
+                                            if row["colour"]
+                                            else ""
+                                        )
                                     ):
                                         page = subject_page(
                                             g, URIRef(subject), row["interval"]
                                         )
                                         if page:
-                                            a(value, href=page)
+                                            a(
+                                                value,
+                                                href=page,
+                                                style=stage_link_style(row["colour"]),
+                                            )
                                         else:
                                             text(value)
                                 else:
