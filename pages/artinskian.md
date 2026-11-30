@@ -3,34 +3,46 @@ layout: page
 title: "Artinskian"
 permalink: /artinskian
 ---
-## GSSP for Artinskian Stage
+{::options auto_ids="false" hard_wrap="false" /}
 
-<h4 class="definition">Definition:</h4>
-<p class="definition">1.2 m above the base of bed 4b, Kurort suite</p>
+## GSSP for Artinskian Stage
+{: #gssp-for-artinskian-stage}
+
+#### Definition:
+{: .definition}
+
+1.2 m above the base of bed 4b, Kurort suite
+{: .definition}
 
 #### Location:
-Dalny Tulkas section, Southern Ural Mts, Russia. 53.88847&deg;N 56.51615&deg;E.
+{: #location}
+
+Dalny Tulkas section, Southern Ural Mts, Russia. 53.88847°N 56.51615°E.
 
 #### Sedimentology:
-
+{: #sedimentology}
 
 #### Primary Markers:
-
+{: #primary-markers}
 
 #### Secondary Markers:
-
+{: #secondary-markers}
 
 #### Paleomagnetics:
-
+{: #paleomagnetics}
 
 #### Correlation Events:
-Conodont FAD _Sweetognathus whitei_
+{: #correlation-events}
+
+Conodont FAD *Sweetognathus whitei*
 
 #### Notes on Derivation of Age:
-
+{: #notes-on-derivation-of-age}
 
 #### Additional Comments:
-
+{: #additional-comments}
 
 #### References:
+{: #references}
+
 Submitted to Episodes
