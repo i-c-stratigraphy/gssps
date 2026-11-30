@@ -1,12 +1,29 @@
-from rdflib import Graph, URIRef, Namespace
-from rdflib.namespace import SDO, RDF, SKOS, TIME, GEO
-from pathlib import Path
-from dominate import document
-from dominate.tags import a, br, meta, table, tbody, td, th, thead, title, tr, h1, h2, style
-from dominate.util import text
-import re
 import json
+import re
 from html import escape
+from pathlib import Path
+
+from dominate import document
+from dominate.tags import (
+    a,
+    br,
+    col,
+    colgroup,
+    h1,
+    h2,
+    meta,
+    style,
+    table,
+    tbody,
+    td,
+    th,
+    thead,
+    title,
+    tr,
+)
+from dominate.util import text
+from rdflib import Graph, Namespace, URIRef
+from rdflib.namespace import GEO, RDF, SDO, SKOS, TIME
 
 GSSP = Namespace("https://data.stratigraphy.org/def/gssp/")
 GTS = Namespace("http://resource.geosciml.org/ontology/timescale/gts#")
@@ -15,6 +32,18 @@ CONTAINMENT = (TIME.intervalStartedBy, TIME.intervalContains, TIME.intervalFinis
 GTSD = Namespace("https://data.stratigraphy.org/data/gts/")
 DATASET_IRI = URIRef("https://data.stratigraphy.org/data/gssps")
 COLUMNS = ("name", "mya", "loc", "wkt", "bl", "ce", "s", "colour", "cit")
+# Percentage proportions of the reference Quaternary table, shared by every table.
+COLUMN_WIDTHS = {
+    "name": 8.25,
+    "mya": 4.62,
+    "loc": 11.82,
+    "wkt": 7.51,
+    "bl": 17.49,
+    "ce": 24.20,
+    "s": 14.22,
+    "cit": 11.89,
+}
+
 
 def make_graph() -> Graph:
     print("Building graph")
@@ -132,7 +161,13 @@ def make_html(
             if column == "cit":
                 pass
             elif column == "wkt":
-                rows[gssp][column] = str(r[column]).strip().replace("POINT (", "").strip(")").replace(" ",", ")
+                rows[gssp][column] = (
+                    str(r[column])
+                    .strip()
+                    .replace("POINT (", "")
+                    .strip(")")
+                    .replace(" ", ", ")
+                )
             else:
                 rows[gssp][column] = str(r[column]) if r[column] is not None else ""
         rows[gssp]["cit"] = []
@@ -160,7 +195,9 @@ def make_html(
     output_path = output_path or Path(__file__).with_name("gssps.html")
     others_output_path = others_output_path or output_path.with_name("others.html")
     write_table(g, rows, output_path, "GSSPs")
-    write_table(g, other_rows(g, set(rows)), others_output_path, "GSSAs & SABS", RANK.Eon)
+    write_table(
+        g, other_rows(g, set(rows)), others_output_path, "GSSAs & SABS", RANK.Eon
+    )
     return output_path
 
 
@@ -171,61 +208,98 @@ def other_rows(g: Graph, included: set[str]) -> dict:
         citations = sorted(g.objects(subject, SDO.citation), key=str)
         if str(subject) in included or not citations:
             continue
-        if not any((subject, RDF.type, kind) in g for kind in (GSSP.GSSP, GSSP.GSSA, GSSP.SABS)):
+        if not any(
+            (subject, RDF.type, kind) in g for kind in (GSSP.GSSP, GSSP.GSSA, GSSP.SABS)
+        ):
             continue
 
         # Prefer the interval's own IRI: several boundaries begin multiple ranks,
         # and some workbook boundary names differ from those in chart data.
         local_name = str(subject).split("#", 1)[0].rsplit("/", 1)[-1]
         interval = GTSD[local_name]
-        names = sorted(str(name) for name in g.objects(interval, SKOS.prefLabel) if name.language == "en")
+        names = sorted(
+            str(name)
+            for name in g.objects(interval, SKOS.prefLabel)
+            if name.language == "en"
+        )
         name = names[0] if names else re.sub(r"(?<=[a-z])(?=[A-Z])", " ", local_name)
         if (subject, RDF.type, GSSP.SABS) in g:
             name += " SABS"
-        ages = [(age, beginning) for beginning in g.objects(interval, TIME.hasBeginning)
-                for age in g.objects(beginning, GTSD.inMYA)]
-        age, age_node = min(ages, key=lambda item: float(item[0])) if ages else (None, None)
+        ages = [
+            (age, beginning)
+            for beginning in g.objects(interval, TIME.hasBeginning)
+            for age in g.objects(beginning, GTSD.inMYA)
+        ]
+        age, age_node = (
+            min(ages, key=lambda item: float(item[0])) if ages else (None, None)
+        )
         geometry = g.value(subject, GEO.hasGeometry)
         wkt = g.value(geometry, GEO.asWKT) if geometry is not None else None
         rows[str(subject)] = {
             "name": name,
             "interval": interval,
             "mya": str(age) if age is not None else "",
-            "uncertainty": g.value(age_node, SDO.marginOfError) if age_node is not None else None,
+            "uncertainty": g.value(age_node, SDO.marginOfError)
+            if age_node is not None
+            else None,
             "loc": str(g.value(subject, SDO.location) or ""),
-            "wkt": str(wkt).strip().replace("POINT (", "").strip(")").replace(" ", ", ") if wkt is not None else "",
+            "wkt": str(wkt).strip().replace("POINT (", "").strip(")").replace(" ", ", ")
+            if wkt is not None
+            else "",
             "bl": str(g.value(subject, GSSP.boundaryLevel) or ""),
             "ce": str(g.value(subject, GSSP.correlationEvents) or ""),
             "s": str(g.value(subject, SDO.status) or ""),
             "colour": str(g.value(interval, SDO.color) or ""),
             "cit": citations,
         }
-    return dict(sorted(rows.items(), key=lambda item: (float(item[1]["mya"]) if item[1]["mya"] else float("inf"), item[1]["name"])))
+    return dict(
+        sorted(
+            rows.items(),
+            key=lambda item: (
+                float(item[1]["mya"]) if item[1]["mya"] else float("inf"),
+                item[1]["name"],
+            ),
+        )
+    )
 
 
 def interval_label(g: Graph, interval: URIRef) -> str:
-    names = sorted(str(name) for name in g.objects(interval, SKOS.prefLabel)
-                   if getattr(name, "language", None) == "en")
-    return names[0] if names else re.sub(
-        r"(?<=[a-z])(?=[A-Z])", " ", str(interval).rsplit("/", 1)[-1])
+    names = sorted(
+        str(name)
+        for name in g.objects(interval, SKOS.prefLabel)
+        if getattr(name, "language", None) == "en"
+    )
+    return (
+        names[0]
+        if names
+        else re.sub(r"(?<=[a-z])(?=[A-Z])", " ", str(interval).rsplit("/", 1)[-1])
+    )
 
 
 def interval_path(g: Graph, interval: URIRef, visited=frozenset()) -> tuple:
     """Follow the three OWL-Time containment relations from child to parent."""
     if interval in visited:
         raise ValueError(f"Cycle in interval hierarchy at {interval}")
-    parents = {parent for relation in CONTAINMENT
-               for parent in g.subjects(relation, interval)
-               if g.value(parent, GTS.rank) is not None}
+    parents = {
+        parent
+        for relation in CONTAINMENT
+        for parent in g.subjects(relation, interval)
+        if g.value(parent, GTS.rank) is not None
+    }
     if not parents:
         # Single-Age Epochs are coextensive: OWL-Time uses intervalEquals
         # instead of the three strict containment relations. Their intervalIn
         # assertion still supplies the intended stratigraphic parent.
-        parents = {parent for parent in g.objects(interval, TIME.intervalIn)
-                   if g.value(parent, GTS.rank) is not None}
+        parents = {
+            parent
+            for parent in g.objects(interval, TIME.intervalIn)
+            if g.value(parent, GTS.rank) is not None
+        }
     if not parents:
         return (interval,)
-    paths = [interval_path(g, parent, visited | {interval}) for parent in sorted(parents)]
+    paths = [
+        interval_path(g, parent, visited | {interval}) for parent in sorted(parents)
+    ]
     # Prefer the full hierarchy if the graph also supplies a transitive shortcut.
     return max(paths, key=lambda path: (len(path), tuple(map(str, path)))) + (interval,)
 
@@ -243,8 +317,29 @@ def table_groups(g: Graph, rows: dict, group_rank: URIRef = RANK.Period) -> dict
     return groups
 
 
-def write_table(g: Graph, rows: dict, output_path: Path, page_title: str,
-                group_rank: URIRef = RANK.Period) -> Path:
+def subject_page(
+    g: Graph, subject: URIRef, interval: URIRef | None = None
+) -> str | None:
+    """Find a record's page, including pages attached to its named interval."""
+    candidates = [subject]
+    if interval is not None:
+        candidates.extend(
+            (interval, URIRef(f"{DATASET_IRI}/{str(interval).rsplit('/', 1)[-1]}"))
+        )
+    for candidate in candidates:
+        pages = sorted(g.objects(candidate, SDO.subjectOf), key=str)
+        if pages:
+            return str(pages[0])
+    return None
+
+
+def write_table(
+    g: Graph,
+    rows: dict,
+    output_path: Path,
+    page_title: str,
+    group_rank: URIRef = RANK.Period,
+) -> Path:
     """Render tables grouped by rank, retaining coloured hierarchy headings."""
     columns = [column for column in COLUMNS if column != "colour"]
     doc = document(title=None)
@@ -258,24 +353,34 @@ def write_table(g: Graph, rows: dict, output_path: Path, page_title: str,
                      vertical-align: top; }
             thead { background: #eee; }
             .hierarchy th { padding: .6rem; }
-            td:last-child { min-width: 12rem; overflow-wrap: anywhere; }
         """)
     with doc:
         h1(page_title)
         for group, entries in table_groups(g, rows, group_rank).items():
-            h2(interval_label(g, group))
-            with table(**{"data-interval": str(group)}):
-                with thead():
-                    with tr():
-                        for column in columns:
-                            th(column)
+            with h2():
+                page = subject_page(g, group, group)
+                if page:
+                    a(interval_label(g, group), href=page)
+                else:
+                    text(interval_label(g, group))
+            with table(
+                style="table-layout:fixed;width:100%;overflow-wrap:anywhere",
+                **{"data-interval": str(group)},
+            ):
+                with colgroup():
+                    for column in columns:
+                        col(style=f"width:{COLUMN_WIDTHS[column]:.2f}%")
+                with thead(), tr():
+                    for column in columns:
+                        th(column)
                 with tbody():
                     previous = ()
                     for subject, row, path in entries:
                         # A Period/Era/Eon can itself have a boundary record;
                         # retain its data row as well as its hierarchy heading.
-                        hierarchy = tuple(node for node in path
-                                          if (node, GTS.rank, RANK.Age) not in g)
+                        hierarchy = tuple(
+                            node for node in path if (node, GTS.rank, RANK.Age) not in g
+                        )
                         common = 0
                         for old, new in zip(previous, hierarchy):
                             if old != new:
@@ -284,9 +389,22 @@ def write_table(g: Graph, rows: dict, output_path: Path, page_title: str,
                         for node in hierarchy[common:]:
                             colour = str(g.value(node, SDO.color) or "")
                             rank = str(g.value(node, GTS.rank) or "").rsplit("/", 1)[-1]
-                            with tr(cls="hierarchy", style=f"background-color:{colour}" if colour else "",
-                                    **{"data-interval": str(node)}):
-                                th(f"{interval_label(g, node)} {rank}", colspan=len(columns), scope="rowgroup")
+                            with (
+                                tr(
+                                    cls="hierarchy",
+                                    style=f"background-color:{colour}"
+                                    if colour
+                                    else "",
+                                    **{"data-interval": str(node)},
+                                ),
+                                th(colspan=len(columns), scope="rowgroup"),
+                            ):
+                                page = subject_page(g, node, node)
+                                if page:
+                                    a(interval_label(g, node), href=page)
+                                    text(f" {rank}")
+                                else:
+                                    text(f"{interval_label(g, node)} {rank}")
                         previous = hierarchy
                         with tr(**{"data-record": subject}):
                             for column in columns:
@@ -297,14 +415,36 @@ def write_table(g: Graph, rows: dict, output_path: Path, page_title: str,
                                             if index:
                                                 br()
                                             if isinstance(item, URIRef):
-                                                names = sorted(str(name) for name in g.objects(item, SDO.name))
-                                                a(names[0] if names else str(item), href=str(item))
+                                                names = sorted(
+                                                    str(name)
+                                                    for name in g.objects(
+                                                        item, SDO.name
+                                                    )
+                                                )
+                                                a(
+                                                    names[0] if names else str(item),
+                                                    href=str(item),
+                                                )
                                             else:
                                                 text(str(item))
-                                elif column == "mya" and row.get("uncertainty") is not None:
-                                    td(f'{value} ± {row["uncertainty"]}')
-                                elif column == "name" and row["colour"]:
-                                    td(value, style=f'background-color:{row["colour"]}')
+                                elif (
+                                    column == "mya"
+                                    and row.get("uncertainty") is not None
+                                ):
+                                    td(f"{value} ± {row['uncertainty']}")
+                                elif column == "name":
+                                    with td(
+                                        style=f"background-color:{row['colour']}"
+                                        if row["colour"]
+                                        else ""
+                                    ):
+                                        page = subject_page(
+                                            g, URIRef(subject), row["interval"]
+                                        )
+                                        if page:
+                                            a(value, href=page)
+                                        else:
+                                            text(value)
                                 else:
                                     td(value)
     output_path.write_text(doc.render() + "\n", encoding="utf-8")
@@ -329,17 +469,25 @@ def write_jekyll_html(
             raise ValueError(f"Template must contain exactly one {marker}")
 
     geojson = json.loads(Path(gssps_geojson).read_text(encoding="utf-8"))
-    if geojson.get("type") != "FeatureCollection" or not isinstance(geojson.get("features"), list):
+    if geojson.get("type") != "FeatureCollection" or not isinstance(
+        geojson.get("features"), list
+    ):
         raise ValueError("Map input must be a GeoJSON FeatureCollection")
     # Prevent a property value from closing the JSON script element.
-    map_data = (json.dumps(geojson, ensure_ascii=True)
-                .replace("<", "\\u003c")
-                .replace("{% endraw %}", "\\u007b% endraw %}"))
+    map_data = (
+        json.dumps(geojson, ensure_ascii=True)
+        .replace("<", "\\u003c")
+        .replace("{% endraw %}", "\\u007b% endraw %}")
+    )
     labels = {
-        "name": "Stage / Interval", "mya": "Age (Ma)",
-        "loc": "Location", "wkt": "Longitude, Latitude",
-        "bl": "Boundary Level", "ce": "Correlation Events",
-        "s": "Status", "cit": "Reference",
+        "name": "Stage / Interval",
+        "mya": "Age (Ma)",
+        "loc": "Location",
+        "wkt": "Longitude, Latitude",
+        "bl": "Boundary Level",
+        "ce": "Correlation Events",
+        "s": "Status",
+        "cit": "Reference",
     }
     fragments = []
     used_ids = set()
@@ -352,7 +500,8 @@ def write_jekyll_html(
 
         def period_heading(match):
             label = match.group(1)
-            anchor = re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")
+            plain_label = re.sub(r"<[^>]+>", "", label)
+            anchor = re.sub(r"[^a-z0-9]+", "-", plain_label.lower()).strip("-")
             if anchor in used_ids:
                 anchor = "others-" + anchor
             used_ids.add(anchor)
@@ -368,18 +517,28 @@ def write_jekyll_html(
         if "proterozoic" not in used_ids:
             fragment, count = re.subn(
                 r'(<tr\b[^>]*data-interval="https://data.stratigraphy.org/data/gts/Proterozoic")',
-                r'\1 id="proterozoic"', fragment, count=1)
+                r'\1 id="proterozoic"',
+                fragment,
+                count=1,
+            )
             if count:
                 used_ids.add("proterozoic")
-        fragments.append(f'<h3 style="text-align: center;">{escape(heading)}</h3>\n{fragment}')
+        fragments.append(
+            f'<h3 style="text-align: center;">{escape(heading)}</h3>\n{fragment}'
+        )
 
     # These payloads are data, not Liquid templates. Keep any literal Liquid
     # syntax in citations or GeoJSON properties from being evaluated by Jekyll.
     def raw(value):
-        return "{% raw %}" + value.replace("{% endraw %}", "&#123;% endraw %}") + "{% endraw %}"
+        return (
+            "{% raw %}"
+            + value.replace("{% endraw %}", "&#123;% endraw %}")
+            + "{% endraw %}"
+        )
 
     result = template.replace("<!-- GENERATED_TABLES -->", raw("\n".join(fragments)))
     result = result.replace("<!-- GENERATED_GEOJSON -->", raw(map_data))
+    result = "\n".join(line.rstrip() for line in result.splitlines()) + "\n"
     output_path = output_path or Path(__file__).parents[2] / "_layouts/table.html"
     Path(output_path).write_text(result, encoding="utf-8")
     return Path(output_path)

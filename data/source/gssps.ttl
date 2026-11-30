@@ -10,7 +10,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 ds:
     a schema:Dataset ;
     schema:dateCreated "2026-09-18"^^xsd:date ;
-    schema:dateModified "2026-09-18"^^xsd:date ;
+    schema:dateModified "2026-11-30"^^xsd:date ;
     schema:hasPart
         gssps:Aalenian ,
         gssps:Aeronian ,
@@ -133,6 +133,10 @@ ds:
     schema:name "ICS Global Boundary Stratotype Section and Points" ;
 .
 
+gssps:Holocene
+    schema:subjectOf <https://stratigraphy.org/gssps/holocene> ;
+.
+
 gssps:Aalenian
     a gssp:GSSP ;
     gts:representsBoundary gtsd:BaseMiddleJurassic ;
@@ -146,6 +150,7 @@ gssps:Aalenian
     schema:citation <https://doi.org/10.18814/epiiugs/2001/v24i3/003> ;
     schema:location "Fuentelsaz, Spain" ;
     schema:status "Ratified 2000" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/aalenian> ;
 .
 
 gssps:Aeronian
@@ -166,6 +171,7 @@ gssps:Aeronian
     schema:status """Ratified 2024;
 
 to replace Trefawr Track, Wales, UK former GSSP""" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/aeronian> ;
 .
 
 gssps:Albian
@@ -219,6 +225,7 @@ gssps:Aquitanian
     schema:citation <https://doi.org/10.18814/epiiugs/1997/v20i1/005> ;
     schema:location "Lemme-Carrosio Section, Allessandria Province, Italy" ;
     schema:status "Ratified 1996" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/aquitanian> ;
 .
 
 gssps:Artinskian
@@ -234,6 +241,7 @@ gssps:Artinskian
     schema:citation <https://doi.org/10.18814/epiiugs/2023/023015> ;
     schema:location "Dalny Tulkas section, Southern Ural Mts, Russia" ;
     schema:status "Ratified 2022" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/artinskian> ;
 .
 
 gssps:Asselian
@@ -249,6 +257,7 @@ gssps:Asselian
     schema:citation <https://doi.org/10.18814/epiiugs/1998/v21i1/003> ;
     schema:location "Aidaralash Creek, Kazakhstan" ;
     schema:status "Ratified 1996" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/asselian> ;
 .
 
 gssps:Bajocian
@@ -264,6 +273,7 @@ gssps:Bajocian
     schema:citation <https://doi.org/10.18814/epiiugs/1997/v20i1/004> ;
     schema:location "Murtinheira Section, Cabo Mondego, Portugal" ;
     schema:status "Ratified 1996" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/bajocian> ;
 .
 
 gssps:Barremian
@@ -302,6 +312,7 @@ gssps:Bashkirian
     schema:citation <https://doi.org/10.18814/epiiugs/1999/v22i4/003> ;
     schema:location "Arrow Canyon, Nevada" ;
     schema:status "Ratified 1996" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/bashkirian> ;
 .
 
 gssps:Bathonian
@@ -317,6 +328,7 @@ gssps:Bathonian
     schema:citation <https://doi.org/10.18814/epiiugs/2009/v32i4/001> ;
     schema:location "Ravin du Bès, Bas-Auran area, Alpes de Haute Provence, France" ;
     schema:status "Ratified 2008" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/bathonian> ;
 .
 
 gssps:Berriasian
@@ -350,6 +362,7 @@ gssps:Calabrian
         <https://doi.org/10.18814/epiiugs/2012/v35i3/001> ;
     schema:location "Vrica, Italy" ;
     schema:status "Ratified 1985 as base of Pleistocene; Ratified 2011 as base of Calabrian" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/calabrian> ;
 .
 
 gssps:Callovian
@@ -418,6 +431,7 @@ gssps:Campanian
     schema:citation <https://doi.org/10.18814/epiiugs/2022/022048> ;
     schema:location "1.4 km NNE from the town of Gubbio, central Italy" ;
     schema:status "Ratified 2022" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/campanian> ;
 .
 
 gssps:Capitanian
@@ -435,6 +449,7 @@ gssps:Capitanian
         <https://doi.org/10.18814/epiiugs/2022/022004> ;
     schema:location "Nipple Hill, SE Guadalupe Mountains, Texas, U.S.A" ;
     schema:status "Ratified 2001" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/capitanian> ;
 .
 
 gssps:Carnian
@@ -450,6 +465,7 @@ gssps:Carnian
     schema:citation <https://doi.org/10.18814/epiiugs/2012/v35i3/003> ;
     schema:location "Prati di Stuores, Dolomites, Italy" ;
     schema:status "Ratified 2008" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/carnian> ;
 .
 
 gssps:Cenomanian
@@ -465,6 +481,7 @@ gssps:Cenomanian
     schema:citation <https://doi.org/10.18814/epiiugs/2004/v27i1/003> ;
     schema:location "Mount Risou, Hautes-Alpes, France" ;
     schema:status "Ratified 2002" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/cenomanian> ;
 .
 
 gssps:Changhsingian
@@ -480,6 +497,7 @@ gssps:Changhsingian
     schema:citation <https://doi.org/10.18814/epiiugs/2006/v29i3/003> ;
     schema:location "Meishan, Zhejiang Province, China" ;
     schema:status "Ratified 2005" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/changhsingian> ;
 .
 
 gssps:Chattian
@@ -495,6 +513,7 @@ gssps:Chattian
     schema:citation <https://doi.org/10.18814/epiiugs/2018/v41i1/018003> ;
     schema:location "Monte Cagnero, Umbria-Marche region, Italy" ;
     schema:status "Ratified 2016" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/chattian> ;
 .
 
 gssps:Chibanian
@@ -510,6 +529,7 @@ gssps:Chibanian
     schema:citation <https://doi.org/10.18814/epiiugs/2020/020080> ;
     schema:location "Chiba section, Japan" ;
     schema:status "Ratified 2020" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/chibanian> ;
 .
 
 <https://data.stratigraphy.org/data/gssps/Chibanian#SABS>
@@ -539,6 +559,7 @@ gssps:Coniacian
     schema:citation <https://doi.org/10.18814/epiiugs/2021/021022> ;
     schema:location "Salzgitter-Salder, Lower Saxony, Germany" ;
     schema:status "Ratified 2021" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/coniacian> ;
 .
 
 gssps:Cryogenian
@@ -547,6 +568,7 @@ gssps:Cryogenian
     schema:citation <https://doi.org/10.18814/epiiugs/2016/v39i1/89231> ;
     schema:location "Will be placed at a that lies stratigraphically beneath the first appearance of widespread glaciation and is assigned in the interim a 'calibrated age' of circa 720 Ma" ;
     schema:status "Proposed" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/cryogenian> ;
 .
 
 gssps:Danian
@@ -562,6 +584,7 @@ gssps:Danian
     schema:citation <https://doi.org/10.18814/epiiugs/2006/v29i4/004> ;
     schema:location "Oued Djerfane, west of El Kef, Tunisia" ;
     schema:status "Ratified 1991" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/danian> ;
 .
 
 gssps:Dapingian
@@ -579,6 +602,7 @@ gssps:Dapingian
         <https://stratigraphy.org/gssps/files/dapingian2.pdf> ;
     schema:location "Huanghuachang Section, NE of Yichang city, Hubei Province, S. China" ;
     schema:status "Ratified 2007" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/dapingian> ;
 .
 
 gssps:Darriwilian
@@ -594,6 +618,7 @@ gssps:Darriwilian
     schema:citation <https://doi.org/10.18814/epiiugs/1997/v20i3/003> ;
     schema:location "Huangnitang section, Changshan, Zhejiang Province, SE China" ;
     schema:status "Ratified 1987" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/darriwilian> ;
 .
 
 gssps:Drumian
@@ -609,6 +634,7 @@ gssps:Drumian
     schema:citation <https://doi.org/10.18814/epiiugs/2007/v30i2/003> ;
     schema:location "Drum Mountains, Millard County, Utah, USA" ;
     schema:status "Ratified 2006" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/drumian> ;
 .
 
 gssps:Ectasian
@@ -632,6 +658,7 @@ gssps:Ediacaran
     schema:citation <https://stratigraphy.org/gssps/files/ediacaran.pdf> ;
     schema:location "Enorama Creek, Flinders Ranges, South Australia" ;
     schema:status "Ratified 1990" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/ediacaran> ;
 .
 
 gssps:Eifelian
@@ -647,6 +674,7 @@ gssps:Eifelian
     schema:citation <https://doi.org/10.18814/epiiugs/1985/v8i2/006> ;
     schema:location "Wetteldorf, Eifel Hills, Germany" ;
     schema:status "Ratified 1985" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/eifelian> ;
 .
 
 gssps:Emsian
@@ -662,6 +690,7 @@ gssps:Emsian
     schema:citation <https://doi.org/10.18814/epiiugs/1997/v20i4/005> ;
     schema:location "Zinzil'ban Gorge in the Kitab State Geological Reserve, Uzbekistan" ;
     schema:status "Ratified 1995" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/emsian> ;
 .
 
 gssps:Eoarchean
@@ -696,6 +725,7 @@ gssps:Famennian
     schema:citation <https://doi.org/10.18814/epiiugs/1993/v16i4/003> ;
     schema:location "Coumiac Quarry, near Cessenon, Montagne Noire, France" ;
     schema:status "Ratified 1993" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/famennian> ;
 .
 
 gssps:Floian
@@ -711,6 +741,7 @@ gssps:Floian
     schema:citation <https://doi.org/10.18814/epiiugs/2004/v27i4/005> ;
     schema:location "Diabasbrottet, Hunneberg, Sweden" ;
     schema:status "Ratified 2002" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/floian> ;
 .
 
 gssps:Fortunian
@@ -726,6 +757,7 @@ gssps:Fortunian
     schema:citation <https://doi.org/10.18814/epiiugs/1994/v17i1.2/002> ;
     schema:location "Fortune Head, SE Newfoundland, Canada" ;
     schema:status "Ratified 1992" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/fortunian> ;
 .
 
 gssps:Frasnian
@@ -741,6 +773,7 @@ gssps:Frasnian
     schema:citation <https://doi.org/10.18814/epiiugs/1987/v10i2/004> ;
     schema:location "Col du Puech de la Suque, Montage Noire, France" ;
     schema:status "Ratified 1986" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/frasnian> ;
 .
 
 gssps:Gelasian
@@ -759,6 +792,7 @@ gssps:Gelasian
         <https://doi.org/10.18814/epiiugs/2010/v33i3/002> ;
     schema:location "Monte San Nicola, Sicily, Italy" ;
     schema:status "Ratified 1996 as base of Gelasian; Ratified 2009 as base of Pleistocene and Quaternary" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/gelasian> ;
 .
 
 gssps:Givetian
@@ -774,6 +808,7 @@ gssps:Givetian
     schema:citation <https://doi.org/10.18814/epiiugs/1995/v18i3/002> ;
     schema:location "Jebel Mech Irdane, Morocco" ;
     schema:status "Ratified 1994" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/givetian> ;
 .
 
 gssps:Gorstian
@@ -792,6 +827,7 @@ gssps:Gorstian
         "Lethaia 14" ;
     schema:location "near Ludlow, UK" ;
     schema:status "Ratified 1980" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/gorstian> ;
 .
 
 gssps:Greenlandian
@@ -806,8 +842,7 @@ gssps:Greenlandian
     gssp:correlationEvents "Climatic - End of the Younger Dryas Chron which is reflected in an abrupt shift to lower deuterium excess values" ;
     schema:citation
         <https://doi.org/10.18814/epiiugs/2008/v31i2/016> ,
-        <https://doi.org/10.18814/epiiugs/2018/018016> ,
-        <https://stratigraphy.org/gssps/files/meghalayan.pdf> ;
+        <https://doi.org/10.18814/epiiugs/2018/018016> ;
     schema:location "North Greenland Ice Core Project, core NGRIP2, central Greenland ice sheet" ;
     schema:status "Holocene GSSP ratifed 2008; Lower Holocene Subseries and Greenlandian Stage ratified: 2018" ;
 .
@@ -825,6 +860,7 @@ gssps:Guzhangian
     schema:citation <https://doi.org/10.18814/epiiugs/2009/v32i1/006> ;
     schema:location "Louyixi, Guzhang County, NW Hunan Province, S. China" ;
     schema:status "Ratified 2008" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/guzhangian> ;
 .
 
 gssps:Gzhelian
@@ -877,6 +913,7 @@ gssps:Hettangian
     schema:citation <https://doi.org/10.18814/epiiugs/2013/v36i3/001> ;
     schema:location "Kuhjoch section, Tyrol, Austria" ;
     schema:status "Ratified 2010" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/hettangian> ;
 .
 
 gssps:Hirnantian
@@ -892,6 +929,7 @@ gssps:Hirnantian
     schema:citation <https://doi.org/10.18814/epiiugs/2006/v29i3/004> ;
     schema:location "Wangjiawan North section, N of Yichang city, Western Hubei Province, China" ;
     schema:status "Ratified 2006" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/hirnantian> ;
 .
 
 gssps:Homerian
@@ -910,6 +948,7 @@ gssps:Homerian
         "Lethaia 14" ;
     schema:location "Sheinton Brook, Homer, UK" ;
     schema:status "Ratified 1980" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/homerian> ;
 .
 
 gssps:Induan
@@ -925,6 +964,7 @@ gssps:Induan
     schema:citation <https://doi.org/10.18814/epiiugs/2001/v24i2/004> ;
     schema:location "Meishan, Zhejiang Province, China" ;
     schema:status "Ratified 2001" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/induan> ;
 .
 
 gssps:Jiangshanian
@@ -940,6 +980,7 @@ gssps:Jiangshanian
     schema:citation <https://doi.org/10.18814/epiiugs/2012/v35i4/002> ;
     schema:location "Duibian B section, Zhejiang province, China" ;
     schema:status "Ratified 2011" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/jiangshanian> ;
 .
 
 gssps:Kasimovian
@@ -963,6 +1004,7 @@ gssps:Katian
     schema:citation <https://doi.org/10.18814/epiiugs/2007/v30i4/002> ;
     schema:location "Black Knob Ridge Section, Atoka, Oklahoma (USA)" ;
     schema:status "Ratified 2006" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/katian> ;
 .
 
 gssps:Kimmeridgian
@@ -1001,6 +1043,7 @@ Budurovignathus praehungaricus is in the uppermost Anisian.""" ;
     schema:citation <https://doi.org/10.18814/epiiugs/2005/v28i4/001> ;
     schema:location "Bagolino, Province of Brescia, Northern Italy" ;
     schema:status "Ratified 2005" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/ladinian> ;
 .
 
 gssps:Langhian
@@ -1035,6 +1078,7 @@ gssps:Lochkovian
         <https://www.schweizerbart.de/publications/detail/isbn/9783510560035> ;
     schema:location "Klonk, near Prague, Czech Republic" ;
     schema:status "Ratified 1972" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/lochkovian> ;
 .
 
 gssps:Ludfordian
@@ -1053,6 +1097,7 @@ gssps:Ludfordian
         "Lethaia 14" ;
     schema:location "near Ludlow, UK" ;
     schema:status "Ratified 1980" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/ludfordian> ;
 .
 
 gssps:Lutetian
@@ -1068,6 +1113,7 @@ gssps:Lutetian
     schema:citation <https://doi.org/10.18814/epiiugs/2011/v34i2/006> ;
     schema:location "Gorrondatxe section, Basque Country, Spain" ;
     schema:status "Ratified 2011" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/lutetian> ;
 .
 
 gssps:Maastrichtian
@@ -1083,6 +1129,7 @@ gssps:Maastrichtian
     schema:citation <https://doi.org/10.18814/epiiugs/2001/v24i4/002> ;
     schema:location "Tercis les Bains, Landes, France" ;
     schema:status "Ratified 2001" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/maastrichtian> ;
 .
 
 gssps:Meghalayan
@@ -1121,6 +1168,7 @@ gssps:Messinian
     schema:citation <https://doi.org/10.18814/epiiugs/2000/v23i3/004> ;
     schema:location "Oued Akrech, Morocco" ;
     schema:status "Ratified 2000" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/messinian> ;
 .
 
 gssps:Moscovian
@@ -1206,6 +1254,7 @@ gssps:Paibian
     schema:citation <https://stratigraphy.org/gssps/files/paibian.pdf> ;
     schema:location "Wuling Mountains, Huayuan County, NW Hunan Province, Chin" ;
     schema:status "Ratified 2003" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/paibian> ;
 .
 
 gssps:Paleoarchean
@@ -1229,6 +1278,7 @@ gssps:Piacenzian
     schema:citation <https://doi.org/10.18814/epiiugs/1998/v21i2/003> ;
     schema:location "Punta Piccola, Sicily, Italy" ;
     schema:status "Ratified 1997" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/piacenzian> ;
 .
 
 gssps:Pliensbachian
@@ -1244,6 +1294,7 @@ gssps:Pliensbachian
     schema:citation <https://doi.org/10.18814/epiiugs/2006/v29i2/003> ;
     schema:location "Wine Haven, Robin Hood's Bay, Yorkshire Coast, England" ;
     schema:status "Ratified 2005" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/pliensbachian> ;
 .
 
 gssps:Pragian
@@ -1259,6 +1310,7 @@ gssps:Pragian
     schema:citation <https://doi.org/10.18814/epiiugs/1989/v12i2/014> ;
     schema:location "Velká Chuchle, Prague, Czech Republic" ;
     schema:status "Ratified 1989" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/pragian> ;
 .
 
 gssps:Priabonian
@@ -1274,6 +1326,7 @@ gssps:Priabonian
     schema:citation <https://doi.org/10.18814/epiiugs/2020/020074> ;
     schema:location "Alano section, Piave River; Veneto Prealps, Belluno province, N. Italy" ;
     schema:status "Ratified 2020" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/priabonian> ;
 .
 
 gssps:Pridoli
@@ -1291,6 +1344,7 @@ gssps:Pridoli
         "Geol. Series, Nat. Mus. Wales, 9, p. 90 - 100, 1989" ;
     schema:location "Požáry Section, Reporyje, Prague, Czech Republic" ;
     schema:status "Ratified 1984" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/pridoli> ;
 .
 
 gssps:Rhaetian
@@ -1316,6 +1370,7 @@ gssps:Rhuddanian
         "Silurian Times No. 14 (2006)" ;
     schema:location "Dob's Linn, Scotland" ;
     schema:status "Ratified 1984" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/rhuddanian> ;
 .
 
 gssps:Rhyacian
@@ -1341,6 +1396,7 @@ gssps:Roadian
         <https://doi.org/10.1016/j.earscirev.2020.103412> ;
     schema:location "Stratotype Canyon, Texas, U.S.A" ;
     schema:status "Ratified 2001" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/roadian> ;
 .
 
 gssps:Rupelian
@@ -1356,6 +1412,7 @@ gssps:Rupelian
     schema:citation <https://doi.org/10.18814/epiiugs/1993/v16i3/002> ;
     schema:location "Massignano, near Ancona, Italy" ;
     schema:status "Ratified 1992" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/rupelian> ;
 .
 
 gssps:Sakmarian
@@ -1371,6 +1428,7 @@ gssps:Sakmarian
     schema:citation <https://doi.org/10.18814/epiiugs/2020/020059> ;
     schema:location "Usolka section, Southern Ural Mts, Russia" ;
     schema:status "Ratified 2018" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/sakmarian> ;
 .
 
 gssps:Sandbian
@@ -1386,6 +1444,7 @@ gssps:Sandbian
     schema:citation <https://doi.org/10.18814/epiiugs/2000/v23i2/003> ;
     schema:location "Sularp Brook, Fågelsång, Sweden" ;
     schema:status "Ratified 2002" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/sandbian> ;
 .
 
 gssps:Santonian
@@ -1401,6 +1460,7 @@ gssps:Santonian
     schema:citation <https://doi.org/10.18814/epiiugs/2014/v37i1/001> ;
     schema:location "Olazagutia, Navarra, Spain" ;
     schema:status "Ratified 2013" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/santonian> ;
 .
 
 gssps:Selandian
@@ -1416,6 +1476,7 @@ gssps:Selandian
     schema:citation <https://doi.org/10.18814/epiiugs/2011/v34i4/002> ;
     schema:location "Zumaia section, northern Spain" ;
     schema:status "Ratified 2008" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/selandian> ;
 .
 
 gssps:Serpukhovian
@@ -1439,6 +1500,7 @@ gssps:Serravallian
     schema:citation <https://doi.org/10.18814/epiiugs/2009/v32i3/002> ;
     schema:location "Ras il Pellegrin section, Fomm Ir- Rih Bay, west coast of Malta" ;
     schema:status "Ratified 2007" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/serravallian> ;
 .
 
 gssps:Sheinwoodian
@@ -1457,6 +1519,7 @@ gssps:Sheinwoodian
         "Lethaia 14" ;
     schema:location "Hughley Brook, UK" ;
     schema:status "Ratified 1980" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/sheinwoodian> ;
 .
 
 gssps:Siderian
@@ -1480,6 +1543,7 @@ gssps:Sinemurian
     schema:citation <https://doi.org/10.18814/epiiugs/2002/v25i1/003> ;
     schema:location "East Quantoxhead, SW England" ;
     schema:status "Ratified 2000" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/sinemurian> ;
 .
 
 gssps:Statherian
@@ -1516,6 +1580,7 @@ gssps:Telychian
     schema:status """Ratified 2024
 
 to replace Cefn-Cerig Rd, Wales, UK former GSSP""" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/telychian> ;
 .
 
 gssps:Thanetian
@@ -1531,6 +1596,7 @@ gssps:Thanetian
     schema:citation <https://doi.org/10.18814/epiiugs/2011/v34i4/002> ;
     schema:location "Zumaia section, northern Spain" ;
     schema:status "Ratified 2008" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/thanetian> ;
 .
 
 gssps:Tithonian
@@ -1554,6 +1620,7 @@ gssps:Toarcian
     schema:citation <https://doi.org/10.18814/epiiugs/2016/v39i3/99741> ;
     schema:location "Peniche (Portugal)" ;
     schema:status "Ratified 2014" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/toarcian> ;
 .
 
 gssps:Tonian
@@ -1577,6 +1644,7 @@ gssps:Tortonian
     schema:citation <https://doi.org/10.18814/epiiugs/2005/v28i1/001> ;
     schema:location "Monte dei Corvi Beach, near Ancona, Italy" ;
     schema:status "Ratified 2003" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/tortonian> ;
 .
 
 gssps:Tournaisian
@@ -1594,6 +1662,7 @@ gssps:Tournaisian
         "Newsletters on Stratigraphy 2009; 43: 195-205" ;
     schema:location "La Serre, France" ;
     schema:status "Ratified 1990" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/tournaisian> ;
 .
 
 gssps:Tremadocian
@@ -1609,6 +1678,7 @@ gssps:Tremadocian
     schema:citation <https://doi.org/10.18814/epiiugs/2001/v24i1/005> ;
     schema:location "Green Point Section, western Newfoundland" ;
     schema:status "Ratified 2000" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/tremadocian> ;
 .
 
 gssps:Turonian
@@ -1624,6 +1694,7 @@ gssps:Turonian
     schema:citation <https://doi.org/10.18814/epiiugs/2005/v28i2/003> ;
     schema:location "Pueblo, Colorado, USA" ;
     schema:status "Ratified 2003" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/turonian> ;
 .
 
 gssps:UpperPleistocene
@@ -1633,6 +1704,7 @@ gssps:UpperPleistocene
     schema:citation "Head, M.J., Pillans, B., and Zalasiewicz, J.A., [submitted 2020]" ;
     schema:location "GSSP not presently defined" ;
     schema:status "Proposed" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/upper-pleistocene> ;
 .
 
 gssps:Valanginian
@@ -1656,6 +1728,7 @@ gssps:Visean
     schema:citation <https://doi.org/10.18814/epiiugs/2003/v26i2/004> ;
     schema:location "Pengchong, south China" ;
     schema:status "Ratified 2008" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/visean> ;
 .
 
 gssps:Wordian
@@ -1673,6 +1746,7 @@ gssps:Wordian
         <https://doi.org/10.1016/j.palaeo.2020.109668> ;
     schema:location "Guadalupe Pass, Texas, U.S.A" ;
     schema:status "Ratified 2001" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/wordian> ;
 .
 
 gssps:Wuchiapingian
@@ -1690,6 +1764,7 @@ gssps:Wuchiapingian
         <https://doi.org/10.18814/epiiugs/2023/023023> ;
     schema:location "Penglaitan, Guanxi Province, South China" ;
     schema:status "Ratified 2004, Redefinition ratified 2023" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/wuchiapingian> ;
 .
 
 gssps:Ypresian
@@ -1707,6 +1782,7 @@ gssps:Ypresian
         "Micropaleontology 49/1, p.41 - 59, 2003" ;
     schema:location "Dababiya, near Luxor, Egypt" ;
     schema:status "Ratified 2003" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/ypresian> ;
 .
 
 gssps:Zanclean
@@ -1722,6 +1798,7 @@ gssps:Zanclean
     schema:citation <https://doi.org/10.18814/epiiugs/2000/v23i3/005> ;
     schema:location "Eraclea Minoa, Sicily, Italy" ;
     schema:status "Ratified 2000" ;
+    schema:subjectOf <https://stratigraphy.org/gssps/zanclean> ;
 .
 
 <https://doi.org/10.1007/BF02539792>
@@ -1821,7 +1898,7 @@ gssps:Zanclean
     schema:datePublished "1985"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b20 ;
+    schema:isPartOf _:cb24a1fef229445ff1c1a210db8a08bb3dd010c97f2ca182b9b5e97ed7d2f6d08c0 ;
     schema:name "Episodes 1985; 8: 104-109" ;
     schema:pageEnd "109" ;
     schema:pageStart "104" ;
@@ -1832,7 +1909,7 @@ gssps:Zanclean
     schema:datePublished "1985"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b20 ;
+    schema:isPartOf _:cb24a1fef229445ff1c1a210db8a08bb3dd010c97f2ca182b9b5e97ed7d2f6d08c0 ;
     schema:name "Episodes 1985; 8:116-120" ;
     schema:pageEnd "120" ;
     schema:pageStart "116" ;
@@ -1846,7 +1923,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationVolume ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+            schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
             schema:volumeNumber "10" ;
         ] ;
     schema:name "Episodes 1987; 10: 97-101" ;
@@ -1862,7 +1939,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationVolume ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+            schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
             schema:volumeNumber "12" ;
         ] ;
     schema:name "Episodes 1989; 12: 109-113" ;
@@ -1878,7 +1955,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationVolume ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+            schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
             schema:volumeNumber "14" ;
         ] ;
     schema:name "Episodes 1991; 14: 331-336" ;
@@ -1891,7 +1968,7 @@ gssps:Zanclean
     schema:datePublished "2001"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b24 ;
+    schema:isPartOf _:cb120ee87bc831aa80be4112c8766957d8b92d3b6e6ebbea93f22a40f218dddb2ed ;
     schema:name "Episodes 2001; 16: 379-382" ;
     schema:pageEnd "382" ;
     schema:pageStart "379" ;
@@ -1902,7 +1979,7 @@ gssps:Zanclean
     schema:datePublished "1993"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b24 ;
+    schema:isPartOf _:cb120ee87bc831aa80be4112c8766957d8b92d3b6e6ebbea93f22a40f218dddb2ed ;
     schema:name "Episodes 1993; 16: 433-441" ;
     schema:pageEnd "441" ;
     schema:pageStart "433" ;
@@ -1916,7 +1993,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationVolume ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+            schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
             schema:volumeNumber "17" ;
         ] ;
     schema:name "Episodes 1994; 17: 95-100" ;
@@ -1932,7 +2009,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationVolume ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+            schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
             schema:volumeNumber "18" ;
         ] ;
     schema:name "Episodes 1995; 18: 107-115" ;
@@ -1945,7 +2022,7 @@ gssps:Zanclean
     schema:datePublished "1997"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b27 ;
+    schema:isPartOf _:cb26089797883100034553d66e17659a2567abf8e9169773ccfe6770fc5a2b2e0c3 ;
     schema:name "Episodes 1997; 20: 16-22" ;
     schema:pageEnd "22" ;
     schema:pageStart "16" ;
@@ -1956,7 +2033,7 @@ gssps:Zanclean
     schema:datePublished "1997"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b27 ;
+    schema:isPartOf _:cb26089797883100034553d66e17659a2567abf8e9169773ccfe6770fc5a2b2e0c3 ;
     schema:name "Episodes 1997; 20: 23-28" ;
     schema:pageEnd "28" ;
     schema:pageStart "23" ;
@@ -1967,7 +2044,7 @@ gssps:Zanclean
     schema:datePublished "1997"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b27 ;
+    schema:isPartOf _:cb26089797883100034553d66e17659a2567abf8e9169773ccfe6770fc5a2b2e0c3 ;
     schema:name "Episodes 1997; 20: 158-166" ;
     schema:pageEnd "166" ;
     schema:pageStart "158" ;
@@ -1978,7 +2055,7 @@ gssps:Zanclean
     schema:datePublished "1997"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b27 ;
+    schema:isPartOf _:cb26089797883100034553d66e17659a2567abf8e9169773ccfe6770fc5a2b2e0c3 ;
     schema:name "Episodes 1997; 20: 235-240" ;
     schema:pageEnd "240" ;
     schema:pageStart "235" ;
@@ -1992,7 +2069,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationIssue ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b29 ;
+            schema:isPartOf _:cb198713e4d585d2990d25ceec5b23a57d4ca926569ff6caa7c3d52e702338e66ee ;
             schema:issueNumber "1" ;
         ] ;
     schema:name "Episodes 21/1, 11-18, 1998" ;
@@ -2005,7 +2082,7 @@ gssps:Zanclean
     schema:datePublished "1998"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b29 ;
+    schema:isPartOf _:cb198713e4d585d2990d25ceec5b23a57d4ca926569ff6caa7c3d52e702338e66ee ;
     schema:name "Episodes 1998; 21: 82-87" ;
     schema:pageEnd "87" ;
     schema:pageStart "82" ;
@@ -2016,7 +2093,7 @@ gssps:Zanclean
     schema:datePublished "1998"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b29 ;
+    schema:isPartOf _:cb198713e4d585d2990d25ceec5b23a57d4ca926569ff6caa7c3d52e702338e66ee ;
     schema:name "Episodes 1998; 21: 88-93" ;
     schema:pageEnd "93" ;
     schema:pageStart "88" ;
@@ -2030,7 +2107,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationVolume ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+            schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
             schema:volumeNumber "22" ;
         ] ;
     schema:name "Episodes 1999; 22: 272-283" ;
@@ -2043,7 +2120,7 @@ gssps:Zanclean
     schema:datePublished "2000"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b31 ;
+    schema:isPartOf _:cb15848d2ff5f6e64ca53dc6595e21f25a25e24c824c4e2885b9514f43e2cbe7054 ;
     schema:name "Episodes 2000; 23: 102-109" ;
     schema:pageEnd "109" ;
     schema:pageStart "102" ;
@@ -2054,7 +2131,7 @@ gssps:Zanclean
     schema:datePublished "2000"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b31 ;
+    schema:isPartOf _:cb15848d2ff5f6e64ca53dc6595e21f25a25e24c824c4e2885b9514f43e2cbe7054 ;
     schema:name "Episodes 2000; 23: 172-178" ;
     schema:pageEnd "178" ;
     schema:pageStart "172" ;
@@ -2065,7 +2142,7 @@ gssps:Zanclean
     schema:datePublished "2000"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b31 ;
+    schema:isPartOf _:cb15848d2ff5f6e64ca53dc6595e21f25a25e24c824c4e2885b9514f43e2cbe7054 ;
     schema:name "Episodes 2000; 23: 179-187" ;
     schema:pageEnd "187" ;
     schema:pageStart "179" ;
@@ -2076,7 +2153,7 @@ gssps:Zanclean
     schema:datePublished "2001"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b32 ;
+    schema:isPartOf _:cb28822f5a706b3e9bea5f5077520eb9213e20516a04864f1b58aa531e1e6c56118 ;
     schema:name "Episodes 2001; 24: 19-28" ;
     schema:pageEnd "28" ;
     schema:pageStart "19" ;
@@ -2087,7 +2164,7 @@ gssps:Zanclean
     schema:datePublished "2001"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b32 ;
+    schema:isPartOf _:cb28822f5a706b3e9bea5f5077520eb9213e20516a04864f1b58aa531e1e6c56118 ;
     schema:name "Episodes 2001; 24: 102-114" ;
     schema:pageEnd "114" ;
     schema:pageStart "102" ;
@@ -2098,7 +2175,7 @@ gssps:Zanclean
     schema:datePublished "2001"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b32 ;
+    schema:isPartOf _:cb28822f5a706b3e9bea5f5077520eb9213e20516a04864f1b58aa531e1e6c56118 ;
     schema:name "Episodes 2001; 24: 166-175" ;
     schema:pageEnd "175" ;
     schema:pageStart "166" ;
@@ -2109,7 +2186,7 @@ gssps:Zanclean
     schema:datePublished "2001"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b32 ;
+    schema:isPartOf _:cb28822f5a706b3e9bea5f5077520eb9213e20516a04864f1b58aa531e1e6c56118 ;
     schema:name "Episodes 2001; 24: 229-238" ;
     schema:pageEnd "238" ;
     schema:pageStart "229" ;
@@ -2123,7 +2200,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationVolume ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+            schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
             schema:volumeNumber "25" ;
         ] ;
     schema:name "Episodes 2002; 25: 22-28" ;
@@ -2139,7 +2216,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationVolume ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+            schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
             schema:volumeNumber "26" ;
         ] ;
     schema:name "Episodes 2003; 26: 105-115" ;
@@ -2152,7 +2229,7 @@ gssps:Zanclean
     schema:datePublished "2004"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b35 ;
+    schema:isPartOf _:cb19f92ec1b3fd9118b12b3aa1b06764f3d36df82f8555e58f1624afd24655adb99 ;
     schema:name "Episodes 2004; 27: 21-32" ;
     schema:pageEnd "32" ;
     schema:pageStart "21" ;
@@ -2163,7 +2240,7 @@ gssps:Zanclean
     schema:datePublished "2004"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b35 ;
+    schema:isPartOf _:cb19f92ec1b3fd9118b12b3aa1b06764f3d36df82f8555e58f1624afd24655adb99 ;
     schema:name "Episodes 2004; 27: 265-272" ;
     schema:pageEnd "272" ;
     schema:pageStart "265" ;
@@ -2174,7 +2251,7 @@ gssps:Zanclean
     schema:datePublished "2005"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b36 ;
+    schema:isPartOf _:cb1396d3f86c83f6e1e07b07a59c01d659e52abf41bbf532cb8a51e494c99cc6d96 ;
     schema:name "Episodes 2005; 28: 6-17" ;
     schema:pageEnd "17" ;
     schema:pageStart "6" ;
@@ -2185,7 +2262,7 @@ gssps:Zanclean
     schema:datePublished "2005"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b36 ;
+    schema:isPartOf _:cb1396d3f86c83f6e1e07b07a59c01d659e52abf41bbf532cb8a51e494c99cc6d96 ;
     schema:name "Episodes 2005; 28: 93-104" ;
     schema:pageEnd "104" ;
     schema:pageStart "93" ;
@@ -2196,7 +2273,7 @@ gssps:Zanclean
     schema:datePublished "2005"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b36 ;
+    schema:isPartOf _:cb1396d3f86c83f6e1e07b07a59c01d659e52abf41bbf532cb8a51e494c99cc6d96 ;
     schema:name "Episodes 2005; 28: 105-117" ;
     schema:pageEnd "117" ;
     schema:pageStart "105" ;
@@ -2207,7 +2284,7 @@ gssps:Zanclean
     schema:datePublished "2005"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b36 ;
+    schema:isPartOf _:cb1396d3f86c83f6e1e07b07a59c01d659e52abf41bbf532cb8a51e494c99cc6d96 ;
     schema:name "Episodes 2005; 28: 233-244" ;
     schema:pageEnd "244" ;
     schema:pageStart "233" ;
@@ -2218,7 +2295,7 @@ gssps:Zanclean
     schema:datePublished "2006"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b37 ;
+    schema:isPartOf _:cb1972b20b723e530214eff7084f97b319f6b7b8c1c85b90b7d9dfbee9892a2fc9e ;
     schema:name "Episodes 2006; 29: 93-106" ;
     schema:pageEnd "106" ;
     schema:pageStart "93" ;
@@ -2232,7 +2309,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationIssue ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b37 ;
+            schema:isPartOf _:cb1972b20b723e530214eff7084f97b319f6b7b8c1c85b90b7d9dfbee9892a2fc9e ;
             schema:issueNumber "3" ;
         ] ;
     schema:name "Episodes 29/3 p. 175-182. 2006" ;
@@ -2245,7 +2322,7 @@ gssps:Zanclean
     schema:datePublished "2006"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b37 ;
+    schema:isPartOf _:cb1972b20b723e530214eff7084f97b319f6b7b8c1c85b90b7d9dfbee9892a2fc9e ;
     schema:name "Episodes 2006; 29: 183-196" ;
     schema:pageEnd "196" ;
     schema:pageStart "183" ;
@@ -2259,7 +2336,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationIssue ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b37 ;
+            schema:isPartOf _:cb1972b20b723e530214eff7084f97b319f6b7b8c1c85b90b7d9dfbee9892a2fc9e ;
             schema:issueNumber "4" ;
         ] ;
     schema:name "Episodes 2006; 29/4:253-262" ;
@@ -2272,7 +2349,7 @@ gssps:Zanclean
     schema:datePublished "2006"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b37 ;
+    schema:isPartOf _:cb1972b20b723e530214eff7084f97b319f6b7b8c1c85b90b7d9dfbee9892a2fc9e ;
     schema:name "Episodes 2006; 29: 263-278" ;
     schema:pageEnd "278" ;
     schema:pageStart "263" ;
@@ -2283,7 +2360,7 @@ gssps:Zanclean
     schema:datePublished "2007"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b40 ;
+    schema:isPartOf _:cb26a14be78c2df1f80906cb1090370854cfa78517b256390abdce88eac9e401256 ;
     schema:name "Episodes 2007; 30: 85-95" ;
     schema:pageEnd "95" ;
     schema:pageStart "85" ;
@@ -2294,7 +2371,7 @@ gssps:Zanclean
     schema:datePublished "2007"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b40 ;
+    schema:isPartOf _:cb26a14be78c2df1f80906cb1090370854cfa78517b256390abdce88eac9e401256 ;
     schema:name "Episodes 2007; 30: 258-270" ;
     schema:pageEnd "270" ;
     schema:pageStart "258" ;
@@ -2305,7 +2382,7 @@ gssps:Zanclean
     schema:datePublished "2007"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b40 ;
+    schema:isPartOf _:cb26a14be78c2df1f80906cb1090370854cfa78517b256390abdce88eac9e401256 ;
     schema:name "Episodes 2007; 30: 271-286" ;
     schema:pageEnd "286" ;
     schema:pageStart "271" ;
@@ -2318,7 +2395,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationVolume ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+            schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
             schema:volumeNumber "31" ;
         ] ;
     schema:name "Episodes 2008; 31: 264–267" ;
@@ -2331,7 +2408,7 @@ gssps:Zanclean
     schema:datePublished "2009"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b42 ;
+    schema:isPartOf _:cb30c04475c0dcbd77bd8dac9284dc40fae9245d45a3bb842e243afa10541c86748 ;
     schema:name "Episodes 2009; 32: 41-55" ;
     schema:pageEnd "55" ;
     schema:pageStart "41" ;
@@ -2342,7 +2419,7 @@ gssps:Zanclean
     schema:datePublished "2009"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b42 ;
+    schema:isPartOf _:cb30c04475c0dcbd77bd8dac9284dc40fae9245d45a3bb842e243afa10541c86748 ;
     schema:name "Episodes 2009; 32: 152-166" ;
     schema:pageEnd "166" ;
     schema:pageStart "152" ;
@@ -2353,7 +2430,7 @@ gssps:Zanclean
     schema:datePublished "2009"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b42 ;
+    schema:isPartOf _:cb30c04475c0dcbd77bd8dac9284dc40fae9245d45a3bb842e243afa10541c86748 ;
     schema:name "Episodes 2009; 32: 222-248" ;
     schema:pageEnd "248" ;
     schema:pageStart "222" ;
@@ -2367,7 +2444,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationVolume ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+            schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
             schema:volumeNumber "33" ;
         ] ;
     schema:name "Episodes 2010; 33: 152-158" ;
@@ -2380,7 +2457,7 @@ gssps:Zanclean
     schema:datePublished "2011"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b44 ;
+    schema:isPartOf _:cb17472419318566f96920626ee65ec83c9e85935b7ec9ad1cf6c8ebf72cd9beb71 ;
     schema:name "Episodes 2011; 34: 86-108" ;
     schema:pageEnd "108" ;
     schema:pageStart "86" ;
@@ -2391,7 +2468,7 @@ gssps:Zanclean
     schema:datePublished "2012"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b45 ;
+    schema:isPartOf _:cbc053fd40d23353ac90b45a53f36bfa866b4eb83b56c5fcf23942402c50708c77 ;
     schema:name "Episodes 2012; 35: 388-397" ;
     schema:pageEnd "397" ;
     schema:pageStart "388" ;
@@ -2402,7 +2479,7 @@ gssps:Zanclean
     schema:datePublished "2012"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b45 ;
+    schema:isPartOf _:cbc053fd40d23353ac90b45a53f36bfa866b4eb83b56c5fcf23942402c50708c77 ;
     schema:name "Episodes 2012; 35: 414-430" ;
     schema:pageEnd "430" ;
     schema:pageStart "414" ;
@@ -2413,7 +2490,7 @@ gssps:Zanclean
     schema:datePublished "2012"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b45 ;
+    schema:isPartOf _:cbc053fd40d23353ac90b45a53f36bfa866b4eb83b56c5fcf23942402c50708c77 ;
     schema:name "Episodes 2012; 35: 462-477" ;
     schema:pageEnd "477" ;
     schema:pageStart "462" ;
@@ -2427,7 +2504,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationVolume ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+            schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
             schema:volumeNumber "36" ;
         ] ;
     schema:name "Episodes 2013; 36: 162-198" ;
@@ -2443,7 +2520,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationVolume ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+            schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
             schema:volumeNumber "37" ;
         ] ;
     schema:name "Episodes 2014; 37: 2-13" ;
@@ -2455,7 +2532,7 @@ gssps:Zanclean
     a schema:ScholarlyArticle ;
     schema:datePublished "2019"^^xsd:gYear ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b48 ;
+    schema:isPartOf _:cb12c474ce0154e11cdbd2de4170993c1c5cd95c23baa0251f3f10732af1bfb8c85 ;
     schema:name "Episodes 2019; 39" ;
 .
 
@@ -2467,7 +2544,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationIssue ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b48 ;
+            schema:isPartOf _:cb12c474ce0154e11cdbd2de4170993c1c5cd95c23baa0251f3f10732af1bfb8c85 ;
             schema:issueNumber "3" ;
         ] ;
     schema:name "Episodes 2016; 39(3): 460-481" ;
@@ -2485,7 +2562,7 @@ gssps:Zanclean
             schema:isPartOf
                 [
                     a schema:PublicationVolume ;
-                    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+                    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
                     schema:volumeNumber "40" ;
                 ] ;
             schema:issueNumber "3" ;
@@ -2501,7 +2578,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationIssue ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b53 ;
+            schema:isPartOf _:cbdd2458b5e43419681c13f51722a37b2a9a52fafe0d6de67456431b329ce4ab9c ;
             schema:issueNumber "1" ;
         ] ;
     schema:name "Episodes, 41 (1): 17-32." ;
@@ -2519,7 +2596,7 @@ gssps:Zanclean
             schema:isPartOf
                 [
                     a schema:PublicationVolume ;
-                    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+                    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
                     schema:volumeNumber "43" ;
                 ] ;
             schema:issueNumber "4" ;
@@ -2533,7 +2610,7 @@ gssps:Zanclean
     a schema:ScholarlyArticle ;
     schema:datePublished "2021"^^xsd:gYear ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b56 ;
+    schema:isPartOf _:cb1aaf54144cb4c6d5521376d7b1edcfc7025982883895e4a7085d87b9e577c712c ;
     schema:name "Episodes 2021; 44(2): 129-150" ;
     schema:pageEnd "150" ;
     schema:pageStart "129" ;
@@ -2543,7 +2620,7 @@ gssps:Zanclean
     a schema:ScholarlyArticle ;
     schema:datePublished "2021"^^xsd:gYear ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b56 ;
+    schema:isPartOf _:cb1aaf54144cb4c6d5521376d7b1edcfc7025982883895e4a7085d87b9e577c712c ;
     schema:name "Episodes 2021; 44(2): 151-173" ;
     schema:pageEnd "173" ;
     schema:pageStart "151" ;
@@ -2553,7 +2630,7 @@ gssps:Zanclean
     a schema:ScholarlyArticle ;
     schema:datePublished "2021"^^xsd:gYear ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b70 ;
+    schema:isPartOf _:cb3fc05377df5a5caee592d46a84b7bcb5113aaff2736f5db68a3b70f66afd27ea ;
     schema:name "Episodes 2021; 44:317-347" ;
     schema:pageEnd "347" ;
     schema:pageStart "317" ;
@@ -2570,7 +2647,7 @@ gssps:Zanclean
             schema:isPartOf
                 [
                     a schema:PublicationVolume ;
-                    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+                    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
                     schema:volumeNumber "42" ;
                 ] ;
             schema:issueNumber "2" ;
@@ -2592,7 +2669,7 @@ gssps:Zanclean
             schema:isPartOf
                 [
                     a schema:PublicationVolume ;
-                    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+                    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
                     schema:volumeNumber "45" ;
                 ] ;
             schema:issueNumber "3" ;
@@ -2609,7 +2686,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationIssue ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b62 ;
+            schema:isPartOf _:cb7612067662fa60475b5375ca77135090d154714088bc2ef483964ab4c60d233f ;
             schema:issueNumber "2" ;
         ] ;
     schema:name "Episodes 2023; 46(2): 281-307" ;
@@ -2622,7 +2699,7 @@ gssps:Zanclean
     schema:datePublished "2023-02-01"^^xsd:date ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
     schema:name
         "DOI: 10.18814/epiiugs/2022/022048" ,
         "Episodes 2023; 1st February" ;
@@ -2635,7 +2712,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationIssue ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b62 ;
+            schema:isPartOf _:cb7612067662fa60475b5375ca77135090d154714088bc2ef483964ab4c60d233f ;
             schema:issueNumber "4" ;
         ] ;
     schema:name "Episodes 46/4, p. 623-651. 2023" ;
@@ -2647,7 +2724,7 @@ gssps:Zanclean
     a schema:ScholarlyArticle ;
     schema:datePublished "2024"^^xsd:gYear ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b64 ;
+    schema:isPartOf _:cb9c487d50727cc70e92d93ad2577357a6ca122d0b20c244fc9adbf716f4927dc3 ;
     schema:name "Episodes 2024; 47:121-146" ;
     schema:pageEnd "146" ;
     schema:pageStart "121" ;
@@ -2657,7 +2734,7 @@ gssps:Zanclean
     a schema:ScholarlyArticle ;
     schema:datePublished "2024"^^xsd:gYear ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b64 ;
+    schema:isPartOf _:cb9c487d50727cc70e92d93ad2577357a6ca122d0b20c244fc9adbf716f4927dc3 ;
     schema:name "Episodes 2024; 47:147-177" ;
     schema:pageEnd "177" ;
     schema:pageStart "147" ;
@@ -2667,7 +2744,7 @@ gssps:Zanclean
     a schema:ScholarlyArticle ;
     schema:datePublished "2024"^^xsd:gYear ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b64 ;
+    schema:isPartOf _:cb9c487d50727cc70e92d93ad2577357a6ca122d0b20c244fc9adbf716f4927dc3 ;
     schema:name "Episodes 2024; 47:311-333" ;
     schema:pageEnd "333" ;
     schema:pageStart "311" ;
@@ -2677,7 +2754,7 @@ gssps:Zanclean
     a schema:ScholarlyArticle ;
     schema:datePublished "2024"^^xsd:gYear ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b64 ;
+    schema:isPartOf _:cb9c487d50727cc70e92d93ad2577357a6ca122d0b20c244fc9adbf716f4927dc3 ;
     schema:name "Episodes 2024; 47:335-379" ;
     schema:pageEnd "379" ;
     schema:pageStart "335" ;
@@ -2690,7 +2767,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationIssue ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b64 ;
+            schema:isPartOf _:cb9c487d50727cc70e92d93ad2577357a6ca122d0b20c244fc9adbf716f4927dc3 ;
             schema:issueNumber "2" ;
         ] ;
     schema:name "Episodes 2024; 47(2):381-389" ;
@@ -2703,7 +2780,7 @@ gssps:Zanclean
     schema:datePublished "2009"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b42 ;
+    schema:isPartOf _:cb30c04475c0dcbd77bd8dac9284dc40fae9245d45a3bb842e243afa10541c86748 ;
     schema:name "Episodes 2009; 32: 96-113" ;
     schema:pageEnd "113" ;
     schema:pageStart "96" ;
@@ -2717,7 +2794,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationVolume ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b67 ;
+            schema:isPartOf _:cbcce9d708c860f84d8291ec211ab667e77fee2039f9ab72570adf1f49f6e6b37 ;
             schema:volumeNumber "39" ;
         ] ;
     schema:name "Lethaia 39, p.13- 30, 2006" ;
@@ -2733,7 +2810,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationVolume ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b67 ;
+            schema:isPartOf _:cbcce9d708c860f84d8291ec211ab667e77fee2039f9ab72570adf1f49f6e6b37 ;
             schema:volumeNumber "37" ;
         ] ;
     schema:name "Lethaia 37, p. 365-379, 2004" ;
@@ -2791,7 +2868,7 @@ gssps:Zanclean
     schema:datePublished "2011"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b44 ;
+    schema:isPartOf _:cb17472419318566f96920626ee65ec83c9e85935b7ec9ad1cf6c8ebf72cd9beb71 ;
     schema:name "Episodes 2011; 34: 220-243" ;
     schema:pageEnd "243" ;
     schema:pageStart "220" ;
@@ -2821,7 +2898,7 @@ gssps:Zanclean
     a schema:ScholarlyArticle ;
     schema:datePublished "2018"^^xsd:gYear ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b53 ;
+    schema:isPartOf _:cbdd2458b5e43419681c13f51722a37b2a9a52fafe0d6de67456431b329ce4ab9c ;
     schema:name "Episodes 2018; 41: 213-223" ;
     schema:pageEnd "223" ;
     schema:pageStart "213" ;
@@ -2835,7 +2912,7 @@ gssps:Zanclean
     schema:isPartOf
         [
             a schema:PublicationVolume ;
-            schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+            schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
             schema:volumeNumber "5" ;
         ] ;
     schema:name "Episodes 1982; 5: 21-23" ;
@@ -2848,132 +2925,132 @@ gssps:Zanclean
     schema:datePublished "1985"^^xsd:gYear ;
     schema:encodingFormat "application/pdf" ;
     schema:isBasedOn <https://stratigraphy.org/gssps/> ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b20 ;
+    schema:isPartOf _:cb24a1fef229445ff1c1a210db8a08bb3dd010c97f2ca182b9b5e97ed7d2f6d08c0 ;
     schema:name "Episodes 1985; 8: 101-103" ;
     schema:pageEnd "103" ;
     schema:pageStart "101" ;
 .
 
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b24
+_:cb120ee87bc831aa80be4112c8766957d8b92d3b6e6ebbea93f22a40f218dddb2ed
     a schema:PublicationVolume ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
     schema:volumeNumber "16" ;
 .
 
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b35
+_:cb12c474ce0154e11cdbd2de4170993c1c5cd95c23baa0251f3f10732af1bfb8c85
     a schema:PublicationVolume ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
-    schema:volumeNumber "27" ;
-.
-
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b44
-    a schema:PublicationVolume ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
-    schema:volumeNumber "34" ;
-.
-
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b48
-    a schema:PublicationVolume ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
     schema:volumeNumber "39" ;
 .
 
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b53
+_:cb17472419318566f96920626ee65ec83c9e85935b7ec9ad1cf6c8ebf72cd9beb71
     a schema:PublicationVolume ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
-    schema:volumeNumber "41" ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
+    schema:volumeNumber "34" ;
 .
 
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b56
+_:cb19f92ec1b3fd9118b12b3aa1b06764f3d36df82f8555e58f1624afd24655adb99
+    a schema:PublicationVolume ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
+    schema:volumeNumber "27" ;
+.
+
+_:cb1aaf54144cb4c6d5521376d7b1edcfc7025982883895e4a7085d87b9e577c712c
     a schema:PublicationIssue ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b70 ;
+    schema:isPartOf _:cb3fc05377df5a5caee592d46a84b7bcb5113aaff2736f5db68a3b70f66afd27ea ;
     schema:issueNumber "2" ;
 .
 
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b62
+_:cb3fc05377df5a5caee592d46a84b7bcb5113aaff2736f5db68a3b70f66afd27ea
     a schema:PublicationVolume ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
+    schema:volumeNumber "44" ;
+.
+
+_:cb7612067662fa60475b5375ca77135090d154714088bc2ef483964ab4c60d233f
+    a schema:PublicationVolume ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
     schema:volumeNumber "46" ;
 .
 
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b67
+_:cbcce9d708c860f84d8291ec211ab667e77fee2039f9ab72570adf1f49f6e6b37
     a schema:Periodical ;
     schema:name "Lethaia" ;
 .
 
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b70
+_:cbdd2458b5e43419681c13f51722a37b2a9a52fafe0d6de67456431b329ce4ab9c
     a schema:PublicationVolume ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
-    schema:volumeNumber "44" ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
+    schema:volumeNumber "41" ;
 .
 
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b20
+_:cb15848d2ff5f6e64ca53dc6595e21f25a25e24c824c4e2885b9514f43e2cbe7054
     a schema:PublicationVolume ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
-    schema:volumeNumber "8" ;
-.
-
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b29
-    a schema:PublicationVolume ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
-    schema:volumeNumber "21" ;
-.
-
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b31
-    a schema:PublicationVolume ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
     schema:volumeNumber "23" ;
 .
 
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b40
+_:cb198713e4d585d2990d25ceec5b23a57d4ca926569ff6caa7c3d52e702338e66ee
     a schema:PublicationVolume ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
+    schema:volumeNumber "21" ;
+.
+
+_:cb24a1fef229445ff1c1a210db8a08bb3dd010c97f2ca182b9b5e97ed7d2f6d08c0
+    a schema:PublicationVolume ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
+    schema:volumeNumber "8" ;
+.
+
+_:cb26a14be78c2df1f80906cb1090370854cfa78517b256390abdce88eac9e401256
+    a schema:PublicationVolume ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
     schema:volumeNumber "30" ;
 .
 
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b45
+_:cbc053fd40d23353ac90b45a53f36bfa866b4eb83b56c5fcf23942402c50708c77
     a schema:PublicationVolume ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
     schema:volumeNumber "35" ;
 .
 
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b27
+_:cb1396d3f86c83f6e1e07b07a59c01d659e52abf41bbf532cb8a51e494c99cc6d96
     a schema:PublicationVolume ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
-    schema:volumeNumber "20" ;
-.
-
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b32
-    a schema:PublicationVolume ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
-    schema:volumeNumber "24" ;
-.
-
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b36
-    a schema:PublicationVolume ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
     schema:volumeNumber "28" ;
 .
 
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b42
+_:cb26089797883100034553d66e17659a2567abf8e9169773ccfe6770fc5a2b2e0c3
     a schema:PublicationVolume ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
+    schema:volumeNumber "20" ;
+.
+
+_:cb28822f5a706b3e9bea5f5077520eb9213e20516a04864f1b58aa531e1e6c56118
+    a schema:PublicationVolume ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
+    schema:volumeNumber "24" ;
+.
+
+_:cb30c04475c0dcbd77bd8dac9284dc40fae9245d45a3bb842e243afa10541c86748
+    a schema:PublicationVolume ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
     schema:volumeNumber "32" ;
 .
 
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b37
+_:cb1972b20b723e530214eff7084f97b319f6b7b8c1c85b90b7d9dfbee9892a2fc9e
     a schema:PublicationVolume ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
     schema:volumeNumber "29" ;
 .
 
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b64
+_:cb9c487d50727cc70e92d93ad2577357a6ca122d0b20c244fc9adbf716f4927dc3
     a schema:PublicationVolume ;
-    schema:isPartOf _:ne19e3cfc162e4cc598e1e8de55cd3e98b19 ;
+    schema:isPartOf _:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504 ;
     schema:volumeNumber "47" ;
 .
 
-_:ne19e3cfc162e4cc598e1e8de55cd3e98b19
+_:cbd4d5fd0eb953ff7ccac5b90258c2509903a7e0576a42c70d8d4d21119a33f504
     a schema:Periodical ;
     schema:name "Episodes" ;
 .
